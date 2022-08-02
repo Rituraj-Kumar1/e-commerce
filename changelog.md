@@ -1,1 +1,2 @@
 - (2022-07-15T03:51:30): feat: Add product search functionality
+- (2022-08-02T09:53:59): refactor: Migrate state management to Redux Toolkit
