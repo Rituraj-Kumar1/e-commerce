@@ -2,3 +2,4 @@
 - (2022-08-02T09:53:59): refactor: Migrate state management to Redux Toolkit
 - (2022-09-21T11:22:01): feat: Implement user authentication API
 - (2022-10-18T17:21:29): feat: Implement shopping cart logic
+- (2022-10-18T19:20:33): feat: Implement user authentication API
