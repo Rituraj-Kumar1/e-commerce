@@ -6,3 +6,4 @@
 - (2022-11-30T11:35:40): feat: Add product search functionality
 - (2023-02-17T21:00:27): refactor: Migrate state management to Redux Toolkit
 - (2023-03-03T01:15:23): fix: Resolve bug in product checkout flow
+- (2023-03-03T21:22:07): fix: Correct price calculation error in cart
