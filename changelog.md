@@ -8,3 +8,4 @@
 - (2023-03-03T01:15:23): fix: Resolve bug in product checkout flow
 - (2023-03-03T21:22:07): fix: Correct price calculation error in cart
 - (2023-03-03T14:27:30): docs: Update API documentation
+- (2023-03-06T05:08:06): feat: Add product search functionality
