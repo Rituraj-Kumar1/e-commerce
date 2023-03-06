@@ -9,3 +9,4 @@
 - (2023-03-03T21:22:07): fix: Correct price calculation error in cart
 - (2023-03-03T14:27:30): docs: Update API documentation
 - (2023-03-06T05:08:06): feat: Add product search functionality
+- (2023-03-06T20:29:52): test: Write unit tests for user model
