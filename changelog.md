@@ -14,3 +14,4 @@
 - (2023-03-21T18:20:55): chore: Update dependencies
 - (2023-03-20T01:35:38): fix: Correct price calculation error in cart
 - (2023-03-20T04:08:45): refactor: Optimize database queries
+- (2023-03-08T02:13:39): fix: Correct price calculation error in cart
