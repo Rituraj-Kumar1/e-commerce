@@ -12,3 +12,4 @@
 - (2023-03-06T20:29:52): test: Write unit tests for user model
 - (2023-03-21T13:26:54): feat: Add user profile page
 - (2023-03-21T18:20:55): chore: Update dependencies
+- (2023-03-20T01:35:38): fix: Correct price calculation error in cart
