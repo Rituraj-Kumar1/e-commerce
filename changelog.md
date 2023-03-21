@@ -10,3 +10,4 @@
 - (2023-03-03T14:27:30): docs: Update API documentation
 - (2023-03-06T05:08:06): feat: Add product search functionality
 - (2023-03-06T20:29:52): test: Write unit tests for user model
+- (2023-03-21T13:26:54): feat: Add user profile page
