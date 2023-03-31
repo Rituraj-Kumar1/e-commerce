@@ -21,3 +21,4 @@
 - (2023-04-07T16:36:54): refactor: Migrate state management to Redux Toolkit
 - (2023-04-07T16:59:21): feat: Implement user authentication API
 - (2023-04-01T03:09:14): feat: Implement user authentication API
+- (2023-04-01T02:30:17): feat: Implement user authentication API
