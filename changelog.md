@@ -24,3 +24,4 @@
 - (2023-04-01T02:30:17): feat: Implement user authentication API
 - (2023-04-07T12:46:07): feat: Implement shopping cart logic
 - (2023-04-07T00:18:32): feat: Add user profile page
+- (2023-04-07T16:08:41): refactor: Migrate state management to Redux Toolkit
