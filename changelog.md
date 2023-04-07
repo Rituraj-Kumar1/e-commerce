@@ -17,3 +17,4 @@
 - (2023-03-08T02:13:39): fix: Correct price calculation error in cart
 - (2023-03-18T11:46:58): chore: Update dependencies
 - (2023-03-08T14:58:23): docs: Update API documentation
+- (2023-04-07T06:26:50): feat: Add user profile page
