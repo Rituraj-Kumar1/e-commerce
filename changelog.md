@@ -26,3 +26,4 @@
 - (2023-04-07T00:18:32): feat: Add user profile page
 - (2023-04-07T16:08:41): refactor: Migrate state management to Redux Toolkit
 - (2023-04-07T15:34:08): test: Write unit tests for user model
+- (2023-04-08T02:20:08): feat: Implement user authentication API
