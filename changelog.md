@@ -19,3 +19,4 @@
 - (2023-03-08T14:58:23): docs: Update API documentation
 - (2023-04-07T06:26:50): feat: Add user profile page
 - (2023-04-07T16:36:54): refactor: Migrate state management to Redux Toolkit
+- (2023-04-07T16:59:21): feat: Implement user authentication API
