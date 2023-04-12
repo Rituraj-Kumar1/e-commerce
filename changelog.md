@@ -28,3 +28,4 @@
 - (2023-04-07T15:34:08): test: Write unit tests for user model
 - (2023-04-08T02:20:08): feat: Implement user authentication API
 - (2023-04-15T03:24:11): fix: Correct price calculation error in cart
+- (2023-04-13T01:28:57): feat: Add product search functionality
