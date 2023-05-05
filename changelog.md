@@ -35,3 +35,4 @@
 - (2023-05-07T08:02:46): test: Write unit tests for user model
 - (2023-05-07T03:46:33): feat: Implement shopping cart logic
 - (2023-05-05T01:12:57): refactor: Migrate state management to Redux Toolkit
+- (2023-05-05T11:25:26): feat: Implement user authentication API
