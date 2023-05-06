@@ -33,3 +33,4 @@
 - (2023-05-06T18:57:03): feat: Implement shopping cart logic
 - (2023-05-06T21:39:28): test: Write unit tests for user model
 - (2023-05-07T08:02:46): test: Write unit tests for user model
+- (2023-05-07T03:46:33): feat: Implement shopping cart logic
