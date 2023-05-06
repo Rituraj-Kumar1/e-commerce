@@ -30,3 +30,4 @@
 - (2023-04-15T03:24:11): fix: Correct price calculation error in cart
 - (2023-04-13T01:28:57): feat: Add product search functionality
 - (2023-05-06T11:03:20): feat: Add product search functionality
+- (2023-05-06T18:57:03): feat: Implement shopping cart logic
