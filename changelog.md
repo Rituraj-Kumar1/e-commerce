@@ -41,3 +41,4 @@
 - (2023-05-13T17:30:33): refactor: Migrate state management to Redux Toolkit
 - (2023-05-20T21:05:21): style: Refactor CSS for responsive product grid
 - (2023-05-28T17:53:12): fix: Resolve bug in product checkout flow
+- (2023-06-02T02:38:55): docs: Update API documentation
