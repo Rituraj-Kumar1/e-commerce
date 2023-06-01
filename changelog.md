@@ -45,3 +45,4 @@
 - (2023-06-02T23:25:37): fix: Resolve bug in product checkout flow
 - (2023-06-02T08:52:37): refactor: Optimize database queries
 - (2023-06-01T00:58:20): feat: Add product search functionality
+- (2023-06-01T21:46:32): test: Write unit tests for user model
