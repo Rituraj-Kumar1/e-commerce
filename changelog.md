@@ -43,3 +43,4 @@
 - (2023-05-28T17:53:12): fix: Resolve bug in product checkout flow
 - (2023-06-02T02:38:55): docs: Update API documentation
 - (2023-06-02T23:25:37): fix: Resolve bug in product checkout flow
+- (2023-06-02T08:52:37): refactor: Optimize database queries
