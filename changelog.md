@@ -51,3 +51,4 @@
 - (2023-06-26T04:44:16): docs: Update API documentation
 - (2023-06-26T18:47:18): feat: Implement user authentication API
 - (2023-06-04T08:23:07): feat: Implement user authentication API
+- (2023-06-02T18:37:54): feat: Implement shopping cart logic
