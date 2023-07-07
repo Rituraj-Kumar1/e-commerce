@@ -63,3 +63,4 @@
 - (2023-07-17T20:32:57): feat: Add user profile page
 - (2023-07-17T19:47:54): style: Refactor CSS for responsive product grid
 - (2023-07-15T13:33:59): refactor: Optimize database queries
+- (2023-07-07T21:44:28): refactor: Migrate state management to Redux Toolkit
