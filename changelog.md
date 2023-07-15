@@ -53,3 +53,4 @@
 - (2023-06-04T08:23:07): feat: Implement user authentication API
 - (2023-06-02T18:37:54): feat: Implement shopping cart logic
 - (2023-06-09T05:33:20): chore: Update dependencies
+- (2023-07-15T20:57:51): feat: Add user profile page
