@@ -55,3 +55,4 @@
 - (2023-06-09T05:33:20): chore: Update dependencies
 - (2023-07-15T20:57:51): feat: Add user profile page
 - (2023-07-15T05:06:07): docs: Update API documentation
+- (2023-07-15T19:21:35): feat: Implement shopping cart logic
