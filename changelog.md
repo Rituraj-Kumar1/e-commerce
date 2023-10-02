@@ -67,3 +67,4 @@
 - (2023-07-26T00:27:18): docs: Update API documentation
 - (2023-10-02T09:11:19): refactor: Migrate state management to Redux Toolkit
 - (2023-10-02T02:18:59): test: Write unit tests for user model
+- (2023-10-02T12:08:36): fix: Resolve bug in product checkout flow
