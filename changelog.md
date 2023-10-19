@@ -71,3 +71,4 @@
 - (2023-10-02T03:46:13): style: Refactor CSS for responsive product grid
 - (2023-10-02T17:08:51): feat: Implement user authentication API
 - (2023-10-20T16:21:13): feat: Implement user authentication API
+- (2023-10-20T04:24:53): test: Write unit tests for user model
