@@ -82,3 +82,4 @@
 - (2023-11-15T21:15:43): docs: Update API documentation
 - (2023-11-01T08:46:31): feat: Add user profile page
 - (2023-11-01T03:47:04): docs: Update API documentation
+- (2023-11-15T01:20:07): feat: Add user profile page
