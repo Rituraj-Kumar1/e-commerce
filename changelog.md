@@ -79,3 +79,4 @@
 - (2023-10-21T06:41:51): fix: Correct price calculation error in cart
 - (2023-11-15T15:22:31): test: Write unit tests for user model
 - (2023-11-15T18:34:29): fix: Resolve bug in product checkout flow
+- (2023-11-15T21:15:43): docs: Update API documentation
