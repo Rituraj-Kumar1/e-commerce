@@ -77,3 +77,4 @@
 - (2023-10-02T23:18:43): fix: Correct price calculation error in cart
 - (2023-10-10T05:10:34): feat: Implement shopping cart logic
 - (2023-10-21T06:41:51): fix: Correct price calculation error in cart
+- (2023-11-15T15:22:31): test: Write unit tests for user model
