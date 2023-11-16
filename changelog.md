@@ -85,3 +85,4 @@
 - (2023-11-15T01:20:07): feat: Add user profile page
 - (2023-11-15T21:49:50): fix: Correct price calculation error in cart
 - (2023-11-16T18:05:46): refactor: Optimize database queries
+- (2023-11-16T08:58:12): feat: Implement shopping cart logic
