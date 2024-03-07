@@ -95,3 +95,4 @@
 - (2024-03-17T08:28:53): feat: Add user profile page
 - (2024-03-17T17:03:25): refactor: Migrate state management to Redux Toolkit
 - (2024-03-07T03:33:48): refactor: Migrate state management to Redux Toolkit
+- (2024-03-07T17:50:18): docs: Update API documentation
