@@ -93,3 +93,4 @@
 - (2024-02-18T07:57:56): chore: Update dependencies
 - (2024-03-17T08:30:47): feat: Implement shopping cart logic
 - (2024-03-17T08:28:53): feat: Add user profile page
+- (2024-03-17T17:03:25): refactor: Migrate state management to Redux Toolkit
