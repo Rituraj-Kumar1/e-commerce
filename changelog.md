@@ -92,3 +92,4 @@
 - (2024-01-19T09:02:50): docs: Update API documentation
 - (2024-02-18T07:57:56): chore: Update dependencies
 - (2024-03-17T08:30:47): feat: Implement shopping cart logic
+- (2024-03-17T08:28:53): feat: Add user profile page
