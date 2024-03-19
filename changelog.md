@@ -98,3 +98,4 @@
 - (2024-03-07T17:50:18): docs: Update API documentation
 - (2024-03-01T20:43:15): test: Write unit tests for user model
 - (2024-03-01T19:01:54): refactor: Migrate state management to Redux Toolkit
+- (2024-03-20T01:18:43): docs: Update API documentation
