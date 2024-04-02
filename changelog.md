@@ -110,3 +110,4 @@
 - (2024-04-04T11:55:24): refactor: Optimize database queries
 - (2024-04-11T22:20:44): chore: Update dependencies
 - (2024-04-11T08:54:27): docs: Update API documentation
+- (2024-04-02T06:22:43): feat: Add user profile page
