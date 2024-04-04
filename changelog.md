@@ -106,3 +106,4 @@
 - (2024-04-16T09:15:35): fix: Correct price calculation error in cart
 - (2024-04-16T05:51:25): fix: Resolve bug in product checkout flow
 - (2024-04-16T15:40:24): fix: Correct price calculation error in cart
+- (2024-04-04T18:27:22): chore: Update dependencies
