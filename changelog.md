@@ -118,3 +118,4 @@
 - (2024-05-19T23:27:23): feat: Add product search functionality
 - (2024-05-19T05:32:00): fix: Correct price calculation error in cart
 - (2024-05-19T15:24:43): fix: Correct price calculation error in cart
+- (2024-05-17T13:23:11): docs: Update API documentation
