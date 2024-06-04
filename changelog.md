@@ -136,3 +136,4 @@
 - (2024-06-24T12:58:28): test: Write unit tests for user model
 - (2024-06-16T04:37:46): test: Write unit tests for user model
 - (2024-06-16T05:56:57): refactor: Optimize database queries
+- (2024-06-05T00:49:43): docs: Update API documentation
