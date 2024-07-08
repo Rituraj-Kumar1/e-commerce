@@ -147,3 +147,4 @@
 - (2024-07-25T12:16:16): chore: Update dependencies
 - (2024-07-25T03:20:02): chore: Update dependencies
 - (2024-07-08T22:24:10): fix: Resolve bug in product checkout flow
+- (2024-07-08T19:00:02): fix: Resolve bug in product checkout flow
