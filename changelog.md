@@ -175,3 +175,4 @@
 - (2024-11-21T00:36:10): test: Write unit tests for user model
 - (2024-11-13T22:15:28): feat: Add product search functionality
 - (2024-11-13T00:23:08): refactor: Migrate state management to Redux Toolkit
+- (2024-11-09T21:09:42): refactor: Migrate state management to Redux Toolkit
