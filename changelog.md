@@ -165,3 +165,4 @@
 - (2024-10-09T04:06:55): fix: Resolve bug in product checkout flow
 - (2024-10-11T09:02:35): fix: Correct price calculation error in cart
 - (2024-11-09T14:06:47): test: Write unit tests for user model
+- (2024-11-09T20:34:02): refactor: Migrate state management to Redux Toolkit
