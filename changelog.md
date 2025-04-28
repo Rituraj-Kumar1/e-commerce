@@ -190,3 +190,4 @@
 - (2025-04-15T01:33:44): fix: Correct price calculation error in cart
 - (2025-04-15T04:30:07): test: Write unit tests for user model
 - (2025-04-16T07:54:36): test: Write unit tests for user model
+- (2025-04-28T13:20:42): feat: Implement user authentication API
