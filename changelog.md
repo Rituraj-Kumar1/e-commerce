@@ -193,3 +193,4 @@
 - (2025-04-28T13:20:42): feat: Implement user authentication API
 - (2025-04-28T17:43:22): chore: Update dependencies
 - (2025-05-10T08:44:05): fix: Resolve bug in product checkout flow
+- (2025-05-10T09:42:02): refactor: Migrate state management to Redux Toolkit
